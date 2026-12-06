@@ -1,0 +1,25 @@
+codigo,disciplina,professor,alunos,grupo,aulas_semana,tipo_sala
+CAL2-A,Cálculo 2,Cabezas,55,Elétrica 3º,3,comum
+CAL2-B,Cálculo 2,Cabezas,50,Mecânica 3º,3,comum
+CAL2-C,Cálculo 2,Cabezas,48,Civil 3º,3,comum
+CAL2-D,Cálculo 2,Cabezas,45,Produção 3º,3,comum
+FIS2-A,Física 2,João,38,Elétrica 3º,2,comum
+FIS2-B,Física 2,João,35,Mecânica 3º,2,comum
+FIS2-C,Física 2,João,40,Civil 3º,2,comum
+FIS2-D,Física 2,João,32,Produção 3º,2,comum
+ALGL-A,Álgebra Linear,PauloG,52,Elétrica 3º,2,comum
+ALGL-B,Álgebra Linear,PauloG,40,Mecânica 3º,2,comum
+ALGL-C,Álgebra Linear,PauloG,38,Civil 3º,2,comum
+ALGL-D,Álgebra Linear,PauloG,36,Produção 3º,2,comum
+COMP2-A,Computação 2,Arthur,30,Elétrica 3º,2,lab. informática
+COMP2-B,Computação 2,Arthur,28,Mecânica 3º,2,lab. informática
+COMP2-C,Computação 2,Arthur,26,Civil 3º,2,lab. informática
+COMP2-D,Computação 2,Arthur,30,Produção 3º,2,lab. informática
+QEXP-A,Química Experimental,Eliane,45,Elétrica 3º,1,lab. química
+QEXP-B,Química Experimental,Eliane,25,Mecânica 3º,1,lab. química
+QEXP-C,Química Experimental,Eliane,40,Civil 3º,1,lab. química
+QEXP-D,Química Experimental,Eliane,35,Produção 3º,1,lab. química
+FEXP2-A,Física Experimental 2,Felipe,33,Elétrica 3º,1,lab. física
+FEXP2-B,Física Experimental 2,Felipe,58,Mecânica 3º,1,lab. física
+FEXP2-C,Física Experimental 2,Felipe,40,Civil 3º,1,lab. física
+FEXP2-D,Física Experimental 2,Felipe,30,Produção 3º,1,lab. física
